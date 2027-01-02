@@ -174,10 +174,6 @@ def create_app():
         }
         return colors.get(file_type, 'secondary')
 
-    # ── Create DB tables ──────────────────────────────────────────────────────
-    with app.app_context():
-        db.create_all()    
-    
     # ==================== ERROR HANDLERS ====================
     
     @app.errorhandler(404)
